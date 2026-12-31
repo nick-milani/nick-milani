@@ -41,14 +41,14 @@ These three run in your browser. Nothing to install.
   in code, and each zone's soundtrack is synthesized live.
 - **Vibe Zoo** is C running on a real synth, with the same instrument playable in the browser.
 
-## Prophecystack
+## [Prophecystack](https://github.com/nick-milani/prophecystack)
 
 An integration platform where you describe the connection you want and a team of AI agents builds it: a web app, an iPhone
 app and a command line. I built it from November 2025 to January 2026, while models and coding tools were changing month to
 month, then set it aside. It taught me how quickly AI gets you to a capable product, and how much judgement the last 20%
 still takes.
 
-I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app). Code coming soon.
+I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app), and the [code is here](https://github.com/nick-milani/prophecystack).
 
 <table>
 <tr>
