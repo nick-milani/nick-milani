@@ -1,0 +1,55 @@
+# Hi, I'm Nick
+
+I'm a product manager who builds. By day I think about AI products; the rest of the time I make games and musical toys,
+working with AI coding agents. I write about both at
+**[BPM (Big Product Management)](https://nickjmilani.substack.com)**.
+
+These three run in your browser. Nothing to install.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nick-milani.github.io/ausciv/"><img src="https://raw.githubusercontent.com/nick-milani/ausciv/main/web/og-image.png" alt="AUSCIV: a hex map of Australia with a red target on the Pilbara"></a>
+<h3>AUSCIV</h3>
+<p>A satirical real-time strategy game: build Australia's AI economy from dirt to data centres.</p>
+<p><a href="https://nick-milani.github.io/ausciv/"><b>Play</b></a> · <a href="https://github.com/nick-milani/ausciv">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://hiddenforest-entertainment.github.io/pulse-the-koala/"><img src="https://raw.githubusercontent.com/hiddenforest-entertainment/pulse-the-koala/main/media/04-rave-parade.jpg" alt="Pulse the koala running through a rave parade in Berlin"></a>
+<h3>Pulse the Koala</h3>
+<p>A fast 3D platformer about a koala, a glowing tree and a mining billionaire. Nine zones, from Santa Cruz to Uluru.</p>
+<p><a href="https://hiddenforest-entertainment.github.io/pulse-the-koala/"><b>Play</b></a> · <a href="https://github.com/hiddenforest-entertainment/pulse-the-koala">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://hiddenforest-ent.github.io/vibe-zoo/"><img src="https://raw.githubusercontent.com/hiddenforest-ent/vibe-zoo/main/docs/img/social.png" alt="Vibe Zoo on the M-VAVE FM-1 synth"></a>
+<h3>Vibe Zoo</h3>
+<p>Free firmware that turns a pocket synth into a beginner's groovebox. Pick an animal, press play, make a house track.</p>
+<p><a href="https://hiddenforest-ent.github.io/vibe-zoo/"><b>Play</b></a> · <a href="https://github.com/hiddenforest-ent/vibe-zoo">Code</a></p>
+</td>
+</tr>
+</table>
+
+## Under the hood
+
+- **AUSCIV** is plain JavaScript and Canvas 2D, with no framework and no build step. The simulation is deterministic, so the
+  same inputs always replay to the same battle. A Python pipeline turns public elevation data into the map, and 187 tests
+  run on every push.
+- **Pulse** is over 20,000 lines of TypeScript on three.js, with no art or audio files. Every model, course and sound is made
+  in code, and each zone's soundtrack is synthesized live.
+- **Vibe Zoo** is C running on a real synth, with the same instrument playable in the browser.
+
+## Also building (private code)
+
+- **ARTIFACT**: a story game set in a future Bay Area, where an AI game master responds to whatever you type and a rules engine
+  keeps it honest. In development, for release under Hidden Forest Entertainment.
+- **[Prophecystack](https://prpht.ai)**: an integration platform where you describe the connection you want and a team of AI agents
+  builds it. I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app).
+
+## Some things I've written
+
+- [The State of AI Monetization](https://nickjmilani.substack.com/p/the-state-of-ai-monetization): why I think AI pricing is in its 3G phase
+- [The hard tech transition](https://nickjmilani.substack.com/p/pm-guide-to-infinite-money-glitch-ecosystem): the energy, compute and robotics flywheel, and the post behind AUSCIV
+- [What's the hardest part about building enterprise AI agents?](https://nickjmilani.substack.com/p/whats-the-hardest-part-about-building)
+
+Pulse and more to come are released under [Hidden Forest Entertainment](https://github.com/hiddenforest-entertainment).
+Views here are my own, not my employer's.
