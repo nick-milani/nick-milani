@@ -40,8 +40,9 @@ These three run in your browser. Nothing to install.
 
 ## Also building (private code)
 
-- **ARTIFACT**: a story game set in a future Bay Area, where an AI game master responds to whatever you type and a rules engine
-  keeps it honest. In development, for release under Hidden Forest Entertainment.
+- **ARTIFACT**: a story game set in a future Bay Area, built on a stochastic game engine. Type anything you like: an AI game
+  master plays it out, and when something's at stake, the dice decide. The characters have lives of their own. They roam the
+  city, make plans, and can befriend you or turn you down. In development, for release under Hidden Forest Entertainment.
 - **[Prophecystack](https://prpht.ai)**: an integration platform where you describe the connection you want and a team of AI agents
   builds it. I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app).
 
