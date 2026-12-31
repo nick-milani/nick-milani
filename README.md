@@ -38,6 +38,22 @@ These three run in your browser. Nothing to install.
   in code, and each zone's soundtrack is synthesized live.
 - **Vibe Zoo** is C running on a real synth, with the same instrument playable in the browser.
 
+## Prophecystack
+
+An integration platform where you describe the connection you want and a team of AI agents builds it: a web app, an iPhone
+app and a command line. I built it from November 2025 to January 2026, while models and coding tools were changing month to
+month, then set it aside. It taught me how quickly AI gets you to a capable product, and how much judgement the last 20%
+still takes.
+
+I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app). Code coming soon.
+
+<table>
+<tr>
+<td width="50%"><img src="images/prophecystack-agent.jpg" alt="The Prophecystack agent describing an alert pipeline it has just built"></td>
+<td width="50%"><img src="images/prophecystack-workflow.jpg" alt="The Prophecystack workflow view: a trigger followed by two steps"></td>
+</tr>
+</table>
+
 ## Also building (private code)
 
 ### ARTIFACT
@@ -50,18 +66,6 @@ city, make plans, and can befriend you or turn you down. In development, for rel
 <tr>
 <td width="50%"><img src="images/artifact-rave.jpg" alt="ARTIFACT play screen: neon rope lights lead down to a clifftop rave"></td>
 <td width="50%"><img src="images/artifact-chowder-house.jpg" alt="ARTIFACT play screen: the host of a foggy chowder house holds up his tide clock"></td>
-</tr>
-</table>
-
-### [Prophecystack](https://prpht.ai) 
-
-An integration platform where you describe the connection you want and a team of AI agents
-builds it. I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app).
-
-<table>
-<tr>
-<td width="50%"><img src="images/prophecystack-agent.jpg" alt="The Prophecystack agent describing an alert pipeline it has just built"></td>
-<td width="50%"><img src="images/prophecystack-workflow.jpg" alt="The Prophecystack workflow view: a trigger followed by two steps"></td>
 </tr>
 </table>
 
