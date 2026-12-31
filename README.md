@@ -40,11 +40,30 @@ These three run in your browser. Nothing to install.
 
 ## Also building (private code)
 
-- **ARTIFACT**: a story game set in a future Bay Area, built on a stochastic game engine. Type anything you like: an AI game
-  master plays it out, and when something's at stake, the dice decide. The characters have lives of their own. They roam the
-  city, make plans, and can befriend you or turn you down. In development, for release under Hidden Forest Entertainment.
-- **[Prophecystack](https://prpht.ai)**: an integration platform where you describe the connection you want and a team of AI agents
-  builds it. I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app).
+### ARTIFACT
+
+A story game set in a future Bay Area, built on a stochastic game engine. Type anything you like: an AI game
+master plays it out, and when something's at stake, the dice decide. The characters have lives of their own. They roam the
+city, make plans, and can befriend you or turn you down. In development, for release under Hidden Forest Entertainment.
+
+<table>
+<tr>
+<td width="50%"><img src="images/artifact-rave.jpg" alt="ARTIFACT play screen: neon rope lights lead down to a clifftop rave"></td>
+<td width="50%"><img src="images/artifact-chowder-house.jpg" alt="ARTIFACT play screen: the host of a foggy chowder house holds up his tide clock"></td>
+</tr>
+</table>
+
+### [Prophecystack](https://prpht.ai) 
+
+An integration platform where you describe the connection you want and a team of AI agents
+builds it. I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-coded-enterprise-app).
+
+<table>
+<tr>
+<td width="50%"><img src="images/prophecystack-agent.jpg" alt="The Prophecystack agent describing an alert pipeline it has just built"></td>
+<td width="50%"><img src="images/prophecystack-workflow.jpg" alt="The Prophecystack workflow view: a trigger followed by two steps"></td>
+</tr>
+</table>
 
 ## Some things I've written
 
