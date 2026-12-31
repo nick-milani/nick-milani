@@ -1,7 +1,10 @@
 # Hi, I'm Nick
 
-I'm a product manager who builds. By day I think about AI products; the rest of the time I make games and musical toys,
-working with AI coding agents. I write about both at
+**When anyone can build anything, what's worth building?**
+
+I'm a product manager, and that's the question I keep coming back to. AI is collapsing the distance between an idea and a
+working thing, which leaves the harder parts: taste, judgement, and knowing when it's actually good. I explore that by
+building games, instruments and strange software with AI agents, and by writing about what I find at
 **[BPM (Big Product Management)](https://nickjmilani.substack.com)**.
 
 These three run in your browser. Nothing to install.
