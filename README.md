@@ -61,7 +61,7 @@ I wrote about [how it works](https://nickjmilani.substack.com/p/inside-a-vibe-co
 
 ### ARTIFACT
 
-A story game set in a future Bay Area, built on a stochastic game engine. Type anything you like: an AI game
+An RPG set in a future Bay Area, built on a stochastic game engine. Type anything you like: an AI game
 master plays it out, and when something's at stake, the dice decide. The characters have lives of their own. They roam the
 city, make plans, and can befriend you or turn you down. In development, for release under Hidden Forest Entertainment.
 
